@@ -19,11 +19,15 @@ const TOOLS = [
 
 export function Toolbar({ onInsert }: Props) {
   return (
-    <div>
+    <div className="flex gap-1 flex-wrap items-center px-4 py-2 bg-zinc-900 border-b border-zinc-800">
       {TOOLS.map((tool) => (
         <button
           key={tool.title}
+          title={tool.title}
           onClick={() => onInsert(tool.before, tool.after)}
+          className="text-xs px-2 py-1 rounded border border-zinc-700 bg-zinc-800 
+                     text-zinc-400 hover:bg-zinc-700 hover:text-zinc-200 
+                     font-mono transition-colors"
         >
           {tool.label}
         </button>
