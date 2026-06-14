@@ -13,7 +13,7 @@ const TOOLS = [
   { label: "H3", title: "Heading 3", before: "### " },
   { label: "• List", title: "Bullet List", before: "- " },
   { label: "1. List", title: "Numbered", before: "1. " },
-  { label: "`Code`", title: "Inline Code", before: "`", after: "`" },
+  { label: "Code", title: "Inline Code", before: "\u0060", after: "\u0060" },
   { label: "---", title: "Divider", before: "\n---\n" },
 ];
 
