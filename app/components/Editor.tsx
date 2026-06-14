@@ -9,12 +9,14 @@ type Props = {
 export function Editor({ value, onChange, textareaRef }: Props) {
   return (
     <textarea
+      spellCheck={false}
+      autoCorrect="off"
+      autoCapitalize="off"
       ref={textareaRef}
       value={value}
       onChange={(e) => onChange(e.target.value)}
       className="w-full h-full resize-none font-mono text-sm p-4 
              bg-zinc-950 text-zinc-300 outline-none leading-relaxed"
-      spellCheck={false}
       placeholder="Start writing..."
     />
   );
