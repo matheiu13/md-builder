@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { Editor } from "./components/Editor";
 import { Toolbar } from "./components/Toolbar";
 
@@ -30,13 +30,20 @@ export default function Home() {
   };
   return (
     <div className="flex flex-col h-screen bg-zinc-950 text-white">
-      <Toolbar onInsert={insertAt}/>
+      <div className="flex items-center justify-between px-4 py-2 bg-zinc-900 border-b border-zinc-800">
+        <span className="text-xs font-mono text-zinc-500">
+          md-builder / untitled.md
+        </span>
+      </div>
+      <Toolbar onInsert={insertAt} />
       <div className="flex flex-1 overflow-hidden">
-        <Editor
-          value={markdown}
-          onChange={setMarkdown}
-          textareaRef={textareaRef}
-        />
+        <div className="w-1/2 border-r border-zinc-800 overflow-hidden">
+          <Editor
+            value={markdown}
+            onChange={setMarkdown}
+            textareaRef={textareaRef}
+          />
+        </div>
       </div>
     </div>
   );
